@@ -2,6 +2,12 @@ var e=`# Changelog
 
 Was sich in rougeMarv verändert hat – in einfachen Worten.
 
+## 0.21.67 – 26.12.2026
+
+### Verbessert
+
+- Die Heldenwahl in der Taverne zeigt Ruhm, Grundpfad und den nächsten Pfad jedes Helden, dazu Gerücht, Auftrag und Gebräu auf einen Blick.
+
 ## 0.21.66 – 26.12.2026
 
 ### Neu
