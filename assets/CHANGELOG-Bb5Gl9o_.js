@@ -2,6 +2,12 @@ var e=`# Changelog
 
 Was sich in rougeMarv verändert hat – in einfachen Worten.
 
+## 0.21.66 – 26.12.2026
+
+### Neu
+
+- Der Alchemist braut dir gegen Kronen ein Gebräu für den nächsten Run, zum Beispiel für stärkere Tränke oder seltenere Beute.
+
 ## 0.21.65 – 26.12.2026
 
 ### Verbessert
