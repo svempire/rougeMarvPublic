@@ -2,6 +2,12 @@ var e=`# Changelog
 
 Was sich in rougeMarv verändert hat – in einfachen Worten.
 
+## 0.21.65 – 26.12.2026
+
+### Verbessert
+
+- In der Schmiede siehst du alle Upgrades auf einen Blick mit altem und neuem Wert, und beim Umprägen zeigen Pfeile, welche Schadensart zu deiner Ausrüstung passt.
+
 ## 0.21.64 – 26.12.2026
 
 ### Verbessert
