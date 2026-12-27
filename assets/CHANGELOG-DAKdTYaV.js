@@ -2,6 +2,26 @@ var e=`# Changelog
 
 Was sich in rougeMarv verändert hat – in einfachen Worten.
 
+## 0.21.68 – 27.12.2026
+
+### Verbessert
+
+- Giftmischer, Ninja und Rasierklinge sehen natürlicher aus: Der Kopf sitzt auf den Schultern, der Schal weht und die Gesichter sind zu erkennen.
+- An Kopfbedeckungen, Rüstungen, Waffen und Schmuck erkennst du die angelegten Gegenstände jetzt leichter wieder.
+- Ritter, Magier und Assassine gehen natürlicher und führen ihre Waffen im Takt der Schritte.
+- Der Waldläufer hat neu gezeichnete Köpfe mit erkennbarem Gesicht, ohne Pfad und auf allen drei Pfaden.
+- Warlock, Waldläufer, Magier und Assassine finden nur noch leichte Rüstung, die zu ihnen passt: Schwere Helme und Beinteile trägt nur der Ritter.
+- Jeder gefundene Helm, jede Rüstung und jedes Paar Stiefel ist jetzt an jedem Helden zu sehen, auch mit Grundpfad.
+- Rüstungen behalten beim Farbwechsel ihre Schattierung und der Magier trägt einen dunkelblauen Sturmrock mit Goldsaum.
+- Der Waldläufer trägt Hüte, Gewänder, Stiefel und Ringe passend zum Gegenstandssymbol. Sein Umhang ist dunkler und der Hals kürzer. Beim Gehen schwingt der freie Arm im Gegentakt zum Bein, die Bogenhand bleibt ruhiger und der Umhang weht hinter dem Körper. Der Köcher lässt mehr Platz für Ohren und Hutkrempen.
+
+### Behoben
+
+- Beim Waldläufer löst sich der hintere Schuh nicht mehr vom Bein, und gefundene Brustrüstung bleibt ohne rosa Flecken.
+- Die Bögen der Waldläufer-Pfade zeigen Gold und Knochen in der richtigen Farbe, und die Sehne hat keine Lücken mehr.
+- Beim Warlock löst sich der Arm auf den Pfaden Dämonenpakt, Legionsführer und Pestbringer nicht mehr vom Körper.
+- Der Magier hat unter dem Spitzhut und ohne Helm wieder Haare am Hinterkopf.
+
 ## 0.21.67 – 26.12.2026
 
 ### Verbessert
