@@ -2,6 +2,12 @@ var e=`# Changelog
 
 Was sich in rougeMarv verändert hat – in einfachen Worten.
 
+## 0.21.69 – 28.12.2026
+
+### Verbessert
+
+- Robensäume und Waffen bleiben vollständig sichtbar. Die Assassine führt den hinteren Dolch hinter dem Körper, und der Warlock greift lange Zauberstäbe tiefer.
+
 ## 0.21.68 – 27.12.2026
 
 ### Verbessert
