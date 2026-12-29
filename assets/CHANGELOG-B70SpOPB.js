@@ -2,6 +2,12 @@ var e=`# Changelog
 
 Was sich in rougeMarv verändert hat – in einfachen Worten.
 
+## 0.21.71 – 29.12.2026
+
+### Behoben
+
+- In den Neuigkeiten stehen die letzten Änderungen wieder oben, und ein Tipp auf eine Version zeigt sofort alle ihre Einträge.
+
 ## 0.21.70 – 28.12.2026
 
 ### Verbessert
