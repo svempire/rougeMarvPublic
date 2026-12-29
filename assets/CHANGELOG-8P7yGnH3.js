@@ -2,6 +2,12 @@ var e=`# Changelog
 
 Was sich in rougeMarv verändert hat – in einfachen Worten.
 
+## 0.21.73 – 29.12.2026
+
+### Verbessert
+
+- Alle fünf Helden bewegen sich im Kampf und im Dorf flüssiger, während Waffen und Ausrüstung ihren Bewegungen folgen.
+
 ## 0.21.72 – 29.12.2026
 
 ### Verbessert
