@@ -2,6 +2,12 @@ var e=`# Changelog
 
 Was sich in rougeMarv verändert hat – in einfachen Worten.
 
+## 0.21.74 – 30.12.2026
+
+### Neu
+
+- Der Ritter schleudert bei jedem dritten Hieb kleine Gegner durch die Luft. Den Skill Wuchtstoß gibt es dafür nicht mehr.
+
 ## 0.21.73 – 29.12.2026
 
 ### Verbessert
