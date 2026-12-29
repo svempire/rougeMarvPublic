@@ -2,6 +2,12 @@ var e=`# Changelog
 
 Was sich in rougeMarv verändert hat – in einfachen Worten.
 
+## 0.21.72 – 29.12.2026
+
+### Verbessert
+
+- Gegner und Bosse bewegen sich flüssiger und reagieren je nach K�rperbau anders auf Treffer.
+
 ## 0.21.71 – 29.12.2026
 
 ### Behoben
