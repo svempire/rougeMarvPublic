@@ -2,6 +2,32 @@ var e=`# Changelog
 
 Was sich in rougeMarv verändert hat – in einfachen Worten.
 
+## 0.21.77 – 30.12.2026
+
+### Neu
+
+- Nach Stage 5 kommt eine eigene Boss-Stage.
+- Dein erster Held beginnt sofort im Wald.
+- In der Gebietswahl stellst du mit Pfeilen bis zu 10 Härtestufen ein. Härter heißt bessere Werte auf den Funden.
+- Neuanfang: Alle Spielstände beginnen von vorn, deine Einstellungen bleiben.
+- Du hast 3 Plätze für Helden mit eigenem Namen, auch zwei derselben Klasse, und wechselst jederzeit im Dorf.
+- Alle Helden teilen sich Lager und Ruhm.
+- Mit Ruhm kaufst du Grundpfade und weitere Heldenplätze.
+- Für Ruhm wählst du je Grundpfad einen Skill, mit dem deine Runs beginnen.
+- Einen neuen Grundpfad auszuprobieren ist frei, der Wechsel zurück zu einem früheren kostet 150 Kronen.
+- Die Taverne gibt dir lange Aufträge, die über mehrere Runs laufen und Ruhm und Kronen zahlen.
+- Tippst du im Dorf auf deinen Ruhm, siehst du, woher er kommt und was du damit kaufst.
+
+### Verbessert
+
+- Verkaufte Items bringen weniger Kronen, vor allem seltene mit hohem Item-Level.
+- Es sind etwa halb so viele Gegner gleichzeitig unterwegs, dafür bringt jeder mehr Erfahrung und Beute.
+
+### Behoben
+
+- Fehlen vor einem Run noch Grafiken, siehst du einen Ladebalken und kannst zurück zur Stadt. Der Run startet, sobald alles geladen ist.
+- Im Laden springt das Fenster beim Verkaufen nicht mehr, wenn du Items antippst.
+
 ## 0.21.76 – 30.12.2026
 
 ### Verbessert
