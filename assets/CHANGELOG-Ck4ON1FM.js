@@ -2,6 +2,12 @@ var e=`# Changelog
 
 Was sich in rougeMarv verändert hat – in einfachen Worten.
 
+## 0.21.76 – 30.12.2026
+
+### Verbessert
+
+- Wurzeln, Stacheln und Ranken der Bosse sowie die Leuchtpilze im Sumpf fügen sich in das neue Licht ein.
+
 ## 0.21.75 – 30.12.2026
 
 ### Neu
