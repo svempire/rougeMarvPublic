@@ -2,6 +2,12 @@ var e=`# Changelog
 
 Was sich in rougeMarv verändert hat – in einfachen Worten.
 
+## 0.21.80 – 01.01.2027
+
+### Behoben
+
+- Die installierte App blendet die Android-Leisten beim ersten Tippen aus, der Kampf hat keine schwarzen Balken mehr.
+
 ## 0.21.79 – 01.01.2027
 
 ### Verbessert
