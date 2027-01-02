@@ -581,6 +581,161 @@
    }
   ]
  },
+ "denkmal_wald_stage_1": {
+  "anchor": 64,
+  "ground": 35,
+  "marks": []
+ },
+ "denkmal_wald_stage_2": {
+  "anchor": 64,
+  "ground": 132,
+  "marks": []
+ },
+ "denkmal_wald_stage_3": {
+  "anchor": 64,
+  "ground": 132,
+  "marks": []
+ },
+ "denkmal_wald_stage_4": {
+  "anchor": 89,
+  "ground": 132,
+  "marks": [
+   {
+    "kind": "feuer",
+    "x": -74,
+    "y": -20
+   },
+   {
+    "kind": "feuer",
+    "x": 74,
+    "y": -20
+   }
+  ]
+ },
+ "denkmal_schloss_stage_1": {
+  "anchor": 64,
+  "ground": 35,
+  "marks": []
+ },
+ "denkmal_schloss_stage_2": {
+  "anchor": 64,
+  "ground": 115,
+  "marks": []
+ },
+ "denkmal_schloss_stage_3": {
+  "anchor": 64,
+  "ground": 115,
+  "marks": []
+ },
+ "denkmal_schloss_stage_4": {
+  "anchor": 89,
+  "ground": 115,
+  "marks": [
+   {
+    "kind": "feuer",
+    "x": -74,
+    "y": -20
+   },
+   {
+    "kind": "feuer",
+    "x": 74,
+    "y": -20
+   }
+  ]
+ },
+ "denkmal_sumpf_stage_1": {
+  "anchor": 64,
+  "ground": 35,
+  "marks": []
+ },
+ "denkmal_sumpf_stage_2": {
+  "anchor": 64,
+  "ground": 126,
+  "marks": []
+ },
+ "denkmal_sumpf_stage_3": {
+  "anchor": 64,
+  "ground": 126,
+  "marks": []
+ },
+ "denkmal_sumpf_stage_4": {
+  "anchor": 89,
+  "ground": 126,
+  "marks": [
+   {
+    "kind": "feuer",
+    "x": -74,
+    "y": -20
+   },
+   {
+    "kind": "feuer",
+    "x": 74,
+    "y": -20
+   }
+  ]
+ },
+ "denkmal_krypta_stage_1": {
+  "anchor": 64,
+  "ground": 35,
+  "marks": []
+ },
+ "denkmal_krypta_stage_2": {
+  "anchor": 64,
+  "ground": 126,
+  "marks": []
+ },
+ "denkmal_krypta_stage_3": {
+  "anchor": 64,
+  "ground": 126,
+  "marks": []
+ },
+ "denkmal_krypta_stage_4": {
+  "anchor": 89,
+  "ground": 126,
+  "marks": [
+   {
+    "kind": "feuer",
+    "x": -74,
+    "y": -20
+   },
+   {
+    "kind": "feuer",
+    "x": 74,
+    "y": -20
+   }
+  ]
+ },
+ "denkmal_mine_stage_1": {
+  "anchor": 64,
+  "ground": 35,
+  "marks": []
+ },
+ "denkmal_mine_stage_2": {
+  "anchor": 64,
+  "ground": 127,
+  "marks": []
+ },
+ "denkmal_mine_stage_3": {
+  "anchor": 64,
+  "ground": 127,
+  "marks": []
+ },
+ "denkmal_mine_stage_4": {
+  "anchor": 89,
+  "ground": 127,
+  "marks": [
+   {
+    "kind": "feuer",
+    "x": -74,
+    "y": -20
+   },
+   {
+    "kind": "feuer",
+    "x": 74,
+    "y": -20
+   }
+  ]
+ },
  "holzlager": {
   "anchor": 45,
   "ground": 60,
@@ -681,6 +836,37 @@
  "hoftor": {
   "anchor": 72,
   "ground": 100,
+  "marks": []
+ },
+ "torhaus": {
+  "anchor": 110,
+  "ground": 128,
+  "marks": [
+   {
+    "kind": "licht",
+    "x": -46,
+    "y": -44
+   },
+   {
+    "kind": "licht",
+    "x": 68,
+    "y": -44
+   },
+   {
+    "kind": "licht",
+    "x": 9,
+    "y": -74
+   }
+  ]
+ },
+ "eckturm": {
+  "anchor": 63,
+  "ground": 112,
+  "marks": []
+ },
+ "kraeuterkasten": {
+  "anchor": 26,
+  "ground": 30,
   "marks": []
  },
  "wohnhaus_ziegel": {
